@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Trained model binary is large and regenerable via train_model.py -- keep the
+# metrics json (small, meaningful) but skip the pkl itself
+models/*.pkl
+
+.DS_Store
